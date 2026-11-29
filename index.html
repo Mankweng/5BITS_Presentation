@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en-ZA">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>5 BITS — Capstone 2027</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="top">
+        <div class="brand">5 BITS<span>.</span></div>
+        <div class="topmeta">
+          University of Pretoria   /   BMW IT Hub   /   2027
+        </div>
+        <div class="tools">
+          <button class="btn" id="overviewBtn" title="Slide overview (O)">
+            Overview
+          </button>
+          <button class="btn desktop-only" id="fullBtn" title="Fullscreen (F)">
+            Full screen
+          </button>
+        </div>
+      </header>
+      <main id="deck" aria-label="5 BITS interview presentation">
+        <!-- Slide 01: Introduction -->
+        <section class="slide hero active" data-title="Introduction">
+          <div class="copy">
+            <div class="eyebrow">INF 370 · Capstone 2027</div>
+            <h1>5 BITS<span class="accent">.</span></h1>
+            <p class="sub">Five individuals.<br />One proven team.</p>
+            <p class="lead">
+              From academic knowledge to practical digital solutions.
+            </p>
+            <div class="sig">University of Pretoria · Information Systems</div>
+          </div>
+          <svg
+            class="art"
+            viewBox="0 0 470 480"
+            role="img"
+            aria-label="Five connected nodes form a single team"
+          >
+            <defs>
+              <radialGradient id="glow">
+                <stop stop-color="#3285c8" stop-opacity=".25" />
+                <stop offset="1" stop-color="#3285c8" stop-opacity="0" />
+              </radialGradient>
+              <linearGradient id="edge">
+                <stop stop-color="#2a4e72" />
+                <stop offset="1" stop-color="#6ac3ff" />
+              </linearGradient>
+            </defs>
+            <circle cx="235" cy="240" r="225" fill="url(#glow)" />
+            <g fill="none" stroke="#365570" opacity=".65">
+              <circle cx="235" cy="240" r="198" stroke-dasharray="2 10" />
+              <circle cx="235" cy="240" r="171" />
+              <circle cx="235" cy="240" r="115" stroke-dasharray="4 8" />
+              <circle cx="235" cy="240" r="74" />
+            </g>
+            <g stroke="url(#edge)" stroke-width="2" fill="none">
+              <path d="M235 64 403 186 339 384 131 384 67 186Z" />
+              <path
+                d="M235 64 235 240 403 186M235 240 339 384M235 240 131 384M235 240 67 186"
+              />
+            </g>
+            <g fill="#122c45" stroke="#67b5ff" stroke-width="2">
+              <circle cx="235" cy="64" r="27" />
+              <circle cx="403" cy="186" r="27" />
+              <circle cx="339" cy="384" r="27" />
+              <circle cx="131" cy="384" r="27" />
+              <circle cx="67" cy="186" r="27" />
+              <circle cx="235" cy="240" r="55" stroke="#82e2ed" />
+            </g>
+            <g
+              fill="#d7edff"
+              font-family="Segoe UI,Arial"
+              font-size="14"
+              font-weight="700"
+              text-anchor="middle"
+              dominant-baseline="central"
+            >
+              <text x="235" y="64">01</text>
+              <text x="403" y="186">02</text>
+              <text x="339" y="384">03</text>
+              <text x="131" y="384">04</text>
+              <text x="67" y="186">05</text>
+              <text x="235" y="240" font-size="27" fill="#82e2ed">5 BITS</text>
+            </g>
+          </svg>
+        </section>
+        <!-- Slide 02: Meet the team -->
+        <section class="slide" data-title="Meet the team">
+          <div class="eyebrow">01 / People &amp; strengths</div>
+          <h2>
+            Different strengths.<br /><span class="accent"
+              >Shared accountability.</span
+            >
+          </h2>
+          <div class="team">
+            <article class="person">
+              <div
+                class="avatar team-avatar"
+                data-photo="images/team/mankweng.jpeg"
+                data-alt="Mankweng Masekoameng"
+              >
+                MM
+              </div>
+              <h3>Mankweng<br />Masekoameng</h3>
+              <div class="role">
+                Co-Team Lead · System Developer · System Analyst
+              </div>
+              <p class="detail">
+                C#, SQL, systems design and self-directed cybersecurity
+                learning.
+              </p>
+              <p class="detail">
+                <strong>Personal strength:</strong> Initiative and critical
+                thinking.
+              </p>
+            </article>
+            <article class="person">
+              <div
+                class="avatar team-avatar"
+                data-photo="images/team/jaymee.jpeg"
+                data-alt="Jaymee-Leigh Coetzee"
+              >
+                JC
+              </div>
+              <h3>Jaymee<br />Coetzee</h3>
+              <div class="role">Co-Team Lead · System Analyst</div>
+              <p class="detail">
+                Task planning, project leadership and testing project logic.
+              </p>
+              <p class="detail">
+                <strong>Personal strength:</strong> Organisation and
+                accountability.
+              </p>
+            </article>
+
+            <article class="person">
+              <div
+                class="avatar team-avatar"
+                data-photo="images/team/meta.jpeg"
+                data-alt="Meta Mashigo"
+              >
+                MM
+              </div>
+              <h3>Meta<br />Mashigo</h3>
+              <div class="role">System Analyst</div>
+              <p class="detail">
+                Systems analysis, C# fundamentals and SQL concepts.
+              </p>
+              <p class="detail">
+                <strong>Personal strength:</strong> Collaboration and
+                communication.
+              </p>
+            </article>
+            <article class="person">
+              <div
+                class="avatar team-avatar"
+                data-photo="images/team/potsiso.jpeg"
+                data-alt="Potsiso Mocheke"
+              >
+                PM
+              </div>
+              <h3>Potsiso<br />Mocheke</h3>
+              <div class="role">System Analyst</div>
+              <p class="detail">
+                Computer lab assistant experience and team organisation.
+              </p>
+              <p class="detail">
+                <strong>Personal strength:</strong> Leadership and reliability.
+              </p>
+            </article>
+            <article class="person">
+              <div
+                class="avatar team-avatar"
+                data-photo="images/team/derrick.jpeg"
+                data-alt="Derrick Mcube"
+              >
+                DM
+              </div>
+              <h3>Derrick<br />Mcube</h3>
+              <div class="role">System Developer · System Analyst</div>
+              <p class="detail">
+                Programming, database management and data analytics training.
+              </p>
+              <p class="detail">
+                <strong>Personal strength:</strong> Adaptability and active
+                listening.
+              </p>
+            </article>
+          </div>
+          <p class="small">
+            One team, with shared responsibility for technical delivery.
+          </p>
+        </section>
+        <!-- Slide 03: Our journey -->
+        <section class="slide" data-title="Our journey">
+          <div class="eyebrow">02 / Who we are</div>
+          <h2>
+            Built on experience.<br /><span class="accent"
+              >Not just assembled for capstone.</span
+            >
+          </h2>
+          <p class="lead">
+            Our working relationship has developed across multiple academic
+            projects.
+          </p>
+          <div class="timeline">
+            <div class="milestone">
+              <div class="year">FOUNDATIONS</div>
+              <h3>INF 171</h3>
+              <p>Systems theory and collaborative problem-solving.</p>
+            </div>
+            <div class="milestone">
+              <div class="year">DEVELOPMENT</div>
+              <h3>INF 164 &amp; 214</h3>
+              <p>
+                Programming, database design and working in different
+                combinations.
+              </p>
+            </div>
+            <div class="milestone">
+              <div class="year">FULL TEAM</div>
+              <h3>INF 271</h3>
+              <p>
+                All five members worked together on systems analysis and design.
+              </p>
+            </div>
+            <div class="milestone">
+              <div class="year">NEXT CHAPTER</div>
+              <h3>INF 370</h3>
+              <p>Applying our shared foundation to a real industry use case.</p>
+            </div>
+          </div>
+          <div class="callout">
+            We already understand each other's strengths, working styles and
+            expectations.
+          </div>
+        </section>
+        <!-- Slide 04: How we work together -->
+        <section class="slide" data-title="How we work together">
+          <div class="eyebrow">03 / Working together</div>
+          <h2>
+            A practical approach<br />to
+            <span class="accent">reliable delivery.</span>
+          </h2>
+          <div class="process">
+            <div class="step">
+              <div class="n">01</div>
+              <h3>Align</h3>
+              <p>Clarify the problem, requirements and expected outcomes.</p>
+            </div>
+            <div class="step">
+              <div class="n">02</div>
+              <h3>Plan</h3>
+              <p>Allocate tasks by strengths and track progress with Jira.</p>
+            </div>
+            <div class="step">
+              <div class="n">03</div>
+              <h3>Review</h3>
+              <p>
+                Set early internal deadlines, peer-review output and seek
+                feedback.
+              </p>
+            </div>
+            <div class="step">
+              <div class="n">04</div>
+              <h3>Improve</h3>
+              <p>Resolve issues together and adapt as requirements evolve.</p>
+            </div>
+          </div>
+          <div class="tags">
+            <span class="tag">Clear ownership</span
+            ><span class="tag">Open communication</span
+            ><span class="tag">Constructive feedback</span
+            ><span class="tag">Shared responsibility</span>
+          </div>
+          <p class="small">
+            Our existing team habits, applied to an industry project.
+          </p>
+        </section>
+        <!-- Slide 05: Technical capabilities -->
+        <section class="slide" data-title="Technical capabilities">
+          <div class="eyebrow">04 / Technical capabilities</div>
+          <h2>
+            From requirements<br />to
+            <span class="accent">working solutions.</span>
+          </h2>
+          <div class="skillgrid">
+            <div class="skill">
+              <div class="label">01 · Understand</div>
+              <h3>Business &amp; systems analysis</h3>
+              <p>Requirements, process modelling, UML and solution design.</p>
+            </div>
+            <div class="skill">
+              <div class="label">02 · Build</div>
+              <h3>Application development</h3>
+              <p>C#, ASP.NET MVC, LINQ, Entity Framework, AJAX and JSON.</p>
+            </div>
+            <div class="skill">
+              <div class="label">03 · Structure</div>
+              <h3>Data management</h3>
+              <p>
+                SQL, database design, normalisation and performance concepts.
+              </p>
+            </div>
+            <div class="skill">
+              <div class="label">04 · Protect</div>
+              <h3>Security &amp; networking</h3>
+              <p>
+                Networking fundamentals, security awareness and self-directed
+                labs.
+              </p>
+            </div>
+            <div class="skill">
+              <div class="label">05 · Learn</div>
+              <h3>Analytics</h3>
+              <p>
+                Business intelligence and exposure to Python and data analytics.
+              </p>
+            </div>
+            <div class="skill">
+              <div class="label">06 · Validate</div>
+              <h3>Quality &amp; coordination</h3>
+              <p>
+                Testing project logic, peer reviews and task tracking with Jira.
+              </p>
+            </div>
+          </div>
+        </section>
+        <!-- Slide 06: Why BMW IT Hub -->
+        <section class="slide" data-title="Why BMW IT Hub">
+          <div class="eyebrow">05 / Why BMW IT Hub</div>
+          <h2>
+            Beyond the classroom.<br /><span class="accent"
+              >Into real-world impact.</span
+            >
+          </h2>
+          <div class="grid three">
+            <div class="panel">
+              <div class="num">01 / PURPOSE</div>
+              <h3>Meaningful problems</h3>
+              <p>
+                Apply what we learn in Information Systems to real business
+                needs and useful digital solutions.
+              </p>
+            </div>
+            <div class="panel">
+              <div class="num">02 / GROWTH</div>
+              <h3>Industry experience</h3>
+              <p>
+                Learn how professional teams develop, validate and deliver
+                technology in an enterprise environment.
+              </p>
+            </div>
+            <div class="panel">
+              <div class="num">03 / VALUES</div>
+              <h3>Developing others</h3>
+              <p>
+                Our involvement in mentoring, tutoring and student leadership
+                aligns with a collaborative learning environment.
+              </p>
+            </div>
+          </div>
+          <div class="callout">
+            We want to contribute to a meaningful solution while growing into
+            well-rounded technology professionals.
+          </div>
+          <p class="small">
+            Aligned with the BMW IT Hub &amp; University of Pretoria Capstone
+            2027 invitation.
+          </p>
+        </section>
+        <!-- Slide 07: Our commitment -->
+        <section class="slide close" data-title="Our commitment">
+          <div class="endcopy">
+            <div class="eyebrow">06 / Our commitment</div>
+            <div class="big">
+              <span>Ready to learn.</span><span>Ready to contribute.</span
+              ><span>Ready to deliver.</span>
+            </div>
+            <p class="lead">Thank you for considering 5 BITS.</p>
+            <p class="small">
+              BMW IT Hub · Capstone 2027 · Questions &amp; discussion
+            </p>
+          </div>
+          <div class="mark" aria-hidden="true">
+            5 BITS<span class="mark-dot">.</span>
+          </div>
+        </section>
+      </main>
+      <section class="overview" id="overview" aria-label="Slide overview">
+        <div class="ovhead">
+          <h2 class="overview-title">Presentation overview</h2>
+          <button class="btn" id="closeOverview">Close ×</button>
+        </div>
+        <div class="ovgrid" id="ovgrid"></div>
+      </section>
+      <footer class="bottom">
+        <div class="progress" id="progress"></div>
+        <div class="nav">
+          <span class="counter" id="counter">01 / 07</span
+          ><span class="section-name" id="sectionName">Introduction</span>
+        </div>
+        <div class="dots" id="dots" aria-label="Jump to slide"></div>
+        <div class="nav">
+          <button class="btn" id="prev" aria-label="Previous slide">
+            ← <span class="desktop-only">Back</span>
+          </button>
+          <button class="btn primary" id="next" aria-label="Next slide">
+            <span class="desktop-only">Next </span>→
+          </button>
+        </div>
+      </footer>
+    </div>
+    <script src="js/presentation.js" defer></script>
+  </body>
+</html>
