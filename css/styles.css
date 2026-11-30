@@ -1114,3 +1114,79 @@ h3 {
         padding-top: 6px;
     }
 }
+
+/* Final team-slide layout: centered identities and compact vertical rhythm. */
+.slide[data-title="Meet the team"] .person {
+    display: flex;
+    flex-direction: column;
+    grid-row: auto;
+    gap: 6px;
+    padding: 12px;
+}
+.slide[data-title="Meet the team"] .person .avatar {
+    margin: 0 auto;
+    align-self: center;
+    flex-shrink: 0;
+}
+.slide[data-title="Meet the team"] .person h3,
+.slide[data-title="Meet the team"] .person .role {
+    text-align: center;
+    width: 100%;
+    margin: 0;
+}
+.slide[data-title="Meet the team"] .person .credentials {
+    flex: 1;
+    display: block;
+    text-align: left;
+}
+.slide[data-title="Meet the team"] .credential-group h4 {
+    margin: 0 0 5px;
+}
+.slide[data-title="Meet the team"] .credential-group ul {
+    margin: 0;
+    padding-left: 1.1em;
+}
+.slide[data-title="Meet the team"] .person .personal-strength {
+    margin: 0;
+    min-height: 0;
+    padding-top: 6px;
+}
+@media screen and (min-width: 1101px) {
+    .slide[data-title="Meet the team"] {
+        padding: 12px clamp(24px, 5vw, 80px);
+        gap: 10px;
+        align-content: safe center;
+    }
+    .slide[data-title="Meet the team"] h2 {
+        font-size: clamp(30px, 5.3vh, 56px);
+        line-height: 1;
+        margin: 0;
+    }
+    .slide[data-title="Meet the team"] .team {
+        gap: 10px;
+    }
+    .slide[data-title="Meet the team"] .person .avatar {
+        width: 54px;
+        height: 54px;
+    }
+    .slide[data-title="Meet the team"] .person h3 {
+        font-size: clamp(16px, 1.4vw, 22px);
+        line-height: 1.1;
+    }
+    .slide[data-title="Meet the team"] .person .role {
+        min-height: 2.5em;
+        font-size: 11px;
+        line-height: 1.25;
+    }
+    .slide[data-title="Meet the team"] .person .detail {
+        font-size: clamp(12px, 1.65vh, 14px);
+        line-height: 1.25;
+    }
+    .slide[data-title="Meet the team"] .person .personal-strength {
+        min-height: 2.8em;
+    }
+    .slide[data-title="Meet the team"] .small {
+        font-size: 13px;
+        margin: 0;
+    }
+}
